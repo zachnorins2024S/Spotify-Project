@@ -1,0 +1,47 @@
+{
+  "random_state": 42,
+  "n_folds": 5,
+  "test_fraction_from_fold": 0.2,
+  "tracks_in_clean_table": 89740,
+  "unrated_tracks_excluded_from_split": 9393,
+  "rated_tracks_split": 80347,
+  "popularity_median_rated": 37.0,
+  "popularity_class_rule": "high if popularity > rated median, else low",
+  "train_tracks": 64277,
+  "test_tracks": 16070,
+  "train_class_share": {
+    "low": 0.5108,
+    "high": 0.4892
+  },
+  "test_class_share": {
+    "low": 0.5108,
+    "high": 0.4892
+  },
+  "track_overlap_between_splits": 0,
+  "unmapped_genres": [],
+  "group_rule": "most frequent genre group among the track's genres; ties go to alphabetically first group",
+  "track_count_by_group_train": {
+    "Latin & World": 12756,
+    "Electronic & Dance": 12644,
+    "Rock": 8727,
+    "Pop": 7778,
+    "Mood & Other": 7592,
+    "Metal": 5693,
+    "Hip-Hop & R&B": 3546,
+    "Folk & Country": 3098,
+    "Classical & Instrumental": 1819,
+    "Jazz & Blues": 624
+  },
+  "track_count_by_group_test": {
+    "Electronic & Dance": 3191,
+    "Latin & World": 3160,
+    "Rock": 2191,
+    "Pop": 1937,
+    "Mood & Other": 1850,
+    "Metal": 1448,
+    "Hip-Hop & R&B": 887,
+    "Folk & Country": 797,
+    "Classical & Instrumental": 474,
+    "Jazz & Blues": 135
+  }
+}
