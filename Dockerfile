@@ -10,6 +10,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
+ENV SPOTIFY_CSV=/app/spotify-tracks-dataset-detailed.csv
 ENV PORT=8080
 EXPOSE 8080
 
