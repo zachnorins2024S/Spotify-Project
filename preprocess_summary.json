@@ -1,0 +1,165 @@
+{
+  "random_state": 42,
+  "fit_on": "training split only",
+  "target": "pop_class",
+  "feature_columns": [
+    "duration_min",
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "explicit_0",
+    "explicit_1",
+    "key_0",
+    "key_1",
+    "key_10",
+    "key_11",
+    "key_2",
+    "key_3",
+    "key_4",
+    "key_5",
+    "key_6",
+    "key_7",
+    "key_8",
+    "key_9",
+    "mode_0",
+    "mode_1",
+    "time_signature_0",
+    "time_signature_1",
+    "time_signature_3",
+    "time_signature_4",
+    "time_signature_5"
+  ],
+  "n_features": 31,
+  "continuous_features": [
+    "duration_min",
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo"
+  ],
+  "log1p_features": [
+    "duration_min",
+    "speechiness",
+    "instrumentalness",
+    "liveness"
+  ],
+  "log_decision_report": {
+    "duration_min": {
+      "train_skew": 10.822,
+      "train_min": 0.4044333333333333,
+      "log1p_applied": true
+    },
+    "danceability": {
+      "train_skew": -0.3952,
+      "train_min": 0.0,
+      "log1p_applied": false
+    },
+    "energy": {
+      "train_skew": -0.5796,
+      "train_min": 0.0,
+      "log1p_applied": false
+    },
+    "loudness": {
+      "train_skew": -1.9765,
+      "train_min": -49.531,
+      "log1p_applied": false
+    },
+    "speechiness": {
+      "train_skew": 4.4916,
+      "train_min": 0.0,
+      "log1p_applied": true
+    },
+    "acousticness": {
+      "train_skew": 0.6752,
+      "train_min": 0.0,
+      "log1p_applied": false
+    },
+    "instrumentalness": {
+      "train_skew": 1.5209,
+      "train_min": 0.0,
+      "log1p_applied": true
+    },
+    "liveness": {
+      "train_skew": 2.0307,
+      "train_min": 0.0,
+      "log1p_applied": true
+    },
+    "valence": {
+      "train_skew": 0.1358,
+      "train_min": 0.0,
+      "log1p_applied": false
+    },
+    "tempo": {
+      "train_skew": 0.2787,
+      "train_min": 30.322,
+      "log1p_applied": false
+    }
+  },
+  "categorical_features_one_hot": [
+    "explicit",
+    "key",
+    "mode",
+    "time_signature"
+  ],
+  "train_rows": 64277,
+  "test_rows": 16070,
+  "fill_values_from_train_median": {
+    "duration_min": 3.58825,
+    "danceability": 0.576,
+    "energy": 0.683,
+    "loudness": -7.192,
+    "speechiness": 0.0492,
+    "acousticness": 0.183,
+    "instrumentalness": 7.2e-05,
+    "liveness": 0.133,
+    "valence": 0.456,
+    "tempo": 122.455
+  },
+  "train_means_after": {
+    "duration_min": 0.0,
+    "danceability": -0.0,
+    "energy": -0.0,
+    "loudness": -0.0,
+    "speechiness": 0.0,
+    "acousticness": -0.0,
+    "instrumentalness": 0.0,
+    "liveness": 0.0,
+    "valence": 0.0,
+    "tempo": -0.0
+  },
+  "train_stds_after": {
+    "duration_min": 1.0,
+    "danceability": 1.0,
+    "energy": 1.0,
+    "loudness": 1.0,
+    "speechiness": 1.0,
+    "acousticness": 1.0,
+    "instrumentalness": 1.0,
+    "liveness": 1.0,
+    "valence": 1.0,
+    "tempo": 1.0
+  },
+  "excluded_from_features": [
+    "popularity",
+    "track_id",
+    "track_name",
+    "artists",
+    "album_name",
+    "track_genre",
+    "genre_group",
+    "pop_class",
+    "flag_* columns",
+    "iqr_flag_* columns"
+  ]
+}
