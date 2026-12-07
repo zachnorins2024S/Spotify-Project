@@ -1,0 +1,11 @@
+component,explained_variance_ratio,cumulative_ratio,kept
+component_1,0.282907,0.282907,True
+component_2,0.156928,0.439835,True
+component_3,0.127047,0.566882,True
+component_4,0.096033,0.662915,True
+component_5,0.090101,0.753016,True
+component_6,0.080582,0.833598,True
+component_7,0.073692,0.90729,False
+component_8,0.044989,0.952279,False
+component_9,0.033511,0.98579,False
+component_10,0.01421,1.0,False

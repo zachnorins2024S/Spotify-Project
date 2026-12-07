@@ -1,0 +1,4 @@
+test,question,H0,H1,statistic,p_value,decision_alpha_0.05
+Welch t-test,"Mean popularity, explicit vs non-explicit",Mean popularity is equal in both groups,Mean popularity differs between the groups,15.63,4.176e-54,reject H0
+F-test (variance ratio),"Popularity variance, explicit vs non-explicit",Popularity variances are equal in both groups,Popularity variances differ,1.2,8.108e-21,reject H0
+One-way ANOVA F-test,Mean energy across genre groups,Mean energy is equal across all genre groups,At least one genre group has a different mean energy,2113.68,0.000e+00,reject H0

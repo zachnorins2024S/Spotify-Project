@@ -1,0 +1,3 @@
+method,silhouette_sample,ARI_vs_genre_group
+KMeans (k=2),0.2,0.03
+GMM/EM (k=8),-0.02,0.02

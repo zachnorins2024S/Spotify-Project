@@ -1,0 +1,61 @@
+feature,stage,method,statistic,p_value,decision,n_used,critical_value_5pct
+duration_min,before,Shapiro-Wilk,0.522394,3.673e-79,reject normality,5000,
+duration_min,before,D'Agostino K2,107088.923936,0.000e+00,reject normality,64277,
+duration_min,before,Anderson-Darling,2513.292225,,reject normality,64277,0.752
+danceability,before,Shapiro-Wilk,0.986431,1.573e-21,reject normality,5000,
+danceability,before,D'Agostino K2,1644.707041,0.000e+00,reject normality,64277,
+danceability,before,Anderson-Darling,182.683875,,reject normality,64277,0.752
+energy,before,Shapiro-Wilk,0.946842,3.589e-39,reject normality,5000,
+energy,before,D'Agostino K2,4862.414095,0.000e+00,reject normality,64277,
+energy,before,Anderson-Darling,916.27813,,reject normality,64277,0.752
+loudness,before,Shapiro-Wilk,0.844374,6.066e-57,reject normality,5000,
+loudness,before,D'Agostino K2,26452.782661,0.000e+00,reject normality,64277,
+loudness,before,Anderson-Darling,2390.167764,,reject normality,64277,0.752
+speechiness,before,Shapiro-Wilk,0.507662,8.145e-80,reject normality,5000,
+speechiness,before,D'Agostino K2,58535.181251,0.000e+00,reject normality,64277,
+speechiness,before,Anderson-Darling,9498.487737,,reject normality,64277,0.752
+acousticness,before,Shapiro-Wilk,0.840885,2.399e-57,reject normality,5000,
+acousticness,before,D'Agostino K2,21260.011413,0.000e+00,reject normality,64277,
+acousticness,before,Anderson-Darling,3761.954583,,reject normality,64277,0.752
+instrumentalness,before,Shapiro-Wilk,0.577206,1.452e-76,reject normality,5000,
+instrumentalness,before,D'Agostino K2,14114.313436,0.000e+00,reject normality,64277,
+instrumentalness,before,Anderson-Darling,13226.096612,,reject normality,64277,0.752
+liveness,before,Shapiro-Wilk,0.740669,1.348e-66,reject normality,5000,
+liveness,before,D'Agostino K2,24971.975061,0.000e+00,reject normality,64277,
+liveness,before,Anderson-Darling,5606.732685,,reject normality,64277,0.752
+valence,before,Shapiro-Wilk,0.965896,7.875e-33,reject normality,5000,
+valence,before,D'Agostino K2,18384.860457,0.000e+00,reject normality,64277,
+valence,before,Anderson-Darling,474.317411,,reject normality,64277,0.752
+tempo,before,Shapiro-Wilk,0.987161,6.227e-21,reject normality,5000,
+tempo,before,D'Agostino K2,1530.818762,0.000e+00,reject normality,64277,
+tempo,before,Anderson-Darling,191.689131,,reject normality,64277,0.752
+duration_min,after,Shapiro-Wilk,0.972218,4.247e-30,reject normality,5000,
+duration_min,after,D'Agostino K2,5693.46825,0.000e+00,reject normality,64277,
+duration_min,after,Anderson-Darling,326.993336,,reject normality,64277,0.752
+danceability,after,Shapiro-Wilk,0.986778,3.000e-21,reject normality,5000,
+danceability,after,D'Agostino K2,1644.707041,0.000e+00,reject normality,64277,
+danceability,after,Anderson-Darling,182.683875,,reject normality,64277,0.752
+energy,after,Shapiro-Wilk,0.947334,4.941e-39,reject normality,5000,
+energy,after,D'Agostino K2,4862.414095,0.000e+00,reject normality,64277,
+energy,after,Anderson-Darling,916.27813,,reject normality,64277,0.752
+loudness,after,Shapiro-Wilk,0.834007,4.043e-58,reject normality,5000,
+loudness,after,D'Agostino K2,26452.782661,0.000e+00,reject normality,64277,
+loudness,after,Anderson-Darling,2390.167764,,reject normality,64277,0.752
+speechiness,after,Shapiro-Wilk,0.571691,7.725e-77,reject normality,5000,
+speechiness,after,D'Agostino K2,49157.033574,0.000e+00,reject normality,64277,
+speechiness,after,Anderson-Darling,8279.079695,,reject normality,64277,0.752
+acousticness,after,Shapiro-Wilk,0.842445,3.625e-57,reject normality,5000,
+acousticness,after,D'Agostino K2,21260.011413,0.000e+00,reject normality,64277,
+acousticness,after,Anderson-Darling,3761.954583,,reject normality,64277,0.752
+instrumentalness,after,Shapiro-Wilk,0.581008,2.252e-76,reject normality,5000,
+instrumentalness,after,D'Agostino K2,12916.303753,0.000e+00,reject normality,64277,
+instrumentalness,after,Anderson-Darling,12970.565645,,reject normality,64277,0.752
+liveness,after,Shapiro-Wilk,0.790117,1.671e-62,reject normality,5000,
+liveness,after,D'Agostino K2,19036.197258,0.000e+00,reject normality,64277,
+liveness,after,Anderson-Darling,4456.802247,,reject normality,64277,0.752
+valence,after,Shapiro-Wilk,0.968044,5.981e-32,reject normality,5000,
+valence,after,D'Agostino K2,18384.860457,0.000e+00,reject normality,64277,
+valence,after,Anderson-Darling,474.317411,,reject normality,64277,0.752
+tempo,after,Shapiro-Wilk,0.988805,1.726e-19,reject normality,5000,
+tempo,after,D'Agostino K2,1530.818762,0.000e+00,reject normality,64277,
+tempo,after,Anderson-Darling,191.689131,,reject normality,64277,0.752

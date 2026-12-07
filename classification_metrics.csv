@@ -1,0 +1,6 @@
+model,cv_accuracy_mean,cv_accuracy_std,cv_ROC_AUC_mean,test_accuracy,test_macro_F1,test_ROC_AUC
+KNN (k=15),0.63,0.0,0.69,0.63,0.63,0.69
+Decision Tree,0.62,0.0,0.67,0.62,0.61,0.67
+Naive Bayes,0.56,0.0,0.61,0.56,0.54,0.62
+LDA,0.6,0.01,0.64,0.6,0.6,0.64
+Random Forest,0.66,0.0,0.72,0.66,0.66,0.72

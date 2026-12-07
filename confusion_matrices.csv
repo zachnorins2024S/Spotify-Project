@@ -1,0 +1,11 @@
+,pred_low,pred_high,model
+actual_low,4970,3238,KNN (k=15)
+actual_high,2633,5229,KNN (k=15)
+actual_low,4029,4179,Decision Tree
+actual_high,1937,5925,Decision Tree
+actual_low,2769,5439,Naive Bayes
+actual_high,1610,6252,Naive Bayes
+actual_low,4964,3244,LDA
+actual_high,3205,4657,LDA
+actual_low,5138,3070,Random Forest
+actual_high,2432,5430,Random Forest
